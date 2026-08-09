@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grappolo-doro-frascati.github.io/sitemap.xml

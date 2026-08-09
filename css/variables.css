@@ -1,0 +1,37 @@
+/* ============================================================
+   variables.css — Design system a 6 token (osteria romana)
+   Osteria Il Grappolo d'Oro · Frascati
+   ============================================================ */
+:root {
+  /* 6 token del brand (bordeaux e oro) */
+  --ink: #231112;        /* bordeaux notte — sfondo principale */
+  --marble: #331B1B;     /* bordeaux scuro — card / sfondi alternati */
+  --gold: #C9A84C;       /* oro — accent primario */
+  --gold-soft: #E5CD8A;  /* oro chiaro — testo accent su dark */
+  --ivory: #F2E8D5;      /* crema antica — testo principale / sezioni chiare */
+  --muted: #A08B75;      /* marrone grigio — testo secondario */
+
+  /* Derivati */
+  --text-dark: #231112;
+  --text-on-dark: var(--ivory);
+  --text-muted-dark: var(--muted);
+  --text-muted-light: #7d6a55;
+  --gold-deep: #a07f2e;  /* oro su sfondo chiaro (contrasto) */
+  --card-light: #fffdf7;
+
+  /* Tipografia */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Layout */
+  --container: 1180px;
+  --header-h: 72px;
+  --radius-sm: 2px;
+  --radius-md: 8px;
+
+  /* Ombre e movimento */
+  --shadow-card: 0 12px 32px rgba(35, 17, 18, 0.10);
+  --shadow-card-hover: 0 26px 56px rgba(35, 17, 18, 0.22);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
