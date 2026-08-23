@@ -74,16 +74,22 @@
       });
     });
 
-    /* Card / stagger: scrub morbido + once:true (mai one-shot secco) */
+    /* Card / stagger: scrub morbido + once:true (mai one-shot secco).
+       Offset per indice: le card successive entrano leggermente dopo. */
     document.querySelectorAll('[data-reveal="card"]').forEach(function (el) {
+      var idx = 0;
+      if (el.parentElement) {
+        idx = Array.prototype.indexOf.call(el.parentElement.children, el);
+      }
+      var off = Math.min(idx * 1.8, 12); // % di viewport, mai oltre 12
       gsap.to(el, {
         autoAlpha: 1,
         y: 0,
         ease: 'none',
         scrollTrigger: {
           trigger: el,
-          start: 'top 88%',
-          end: 'top 30%',
+          start: 'top ' + (88 - off) + '%',
+          end: 'top ' + (30 - off) + '%',
           scrub: 0.6,
           once: true
         }
